@@ -1,0 +1,11 @@
+---
+description: Client API frontend
+globs: lib/api/**/*
+---
+
+# lib/api/
+
+- Toutes les requêtes HTTP via `lib/api/client.ts`
+- Pas de `fetch` direct dans les composants
+- URL : `NEXT_PUBLIC_API_URL` + prefix `/api/v1`
+- Types : `lib/types/api.ts` (contrat Swagger API)

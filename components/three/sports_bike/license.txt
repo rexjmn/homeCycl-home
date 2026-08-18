@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sports bike
+* source:	https://sketchfab.com/3d-models/sports-bike-f1d8d0ba41be4fa7884e7b02c978668a
+* author:	Ezequiel Oliveira (https://sketchfab.com/ezos.art3d)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sports bike" (https://sketchfab.com/3d-models/sports-bike-f1d8d0ba41be4fa7884e7b02c978668a) by Ezequiel Oliveira (https://sketchfab.com/ezos.art3d) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

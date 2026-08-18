@@ -1,0 +1,21 @@
+---
+description: Règles globales frontend HomeCycl'Home
+globs: **/*
+alwaysApply: true
+---
+
+# homecyclhome-frontend
+
+Application **Next.js** indépendante. L'API backend est un projet séparé : `../homecyclhome-api/`.
+
+Lire `AGENTS.md` avant toute modification.
+
+## Sécurité
+
+- Jamais de secrets dans le code
+- Client API : `lib/api/` uniquement
+- Types API : `lib/types/api.ts` (alignés sur Swagger de l'API)
+
+## Interdit sans demande
+
+- Modifier `components/sections/HomeExperience.tsx`
